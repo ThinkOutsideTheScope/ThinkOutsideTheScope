@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello, adventurers!
 
 <!--
 **ThinkOutsideTheScope/ThinkOutsideTheScope** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+**👀 I'm currently working on many open and closed-source repos, most of which are either open source or not available at all publicly**
+
+I'm also learning C/C++ and GAS Intel assembly. 💀
+
+I'm open to collabing on some projects, but I have a "full plate", and will commit very, very, *very* sparsely
