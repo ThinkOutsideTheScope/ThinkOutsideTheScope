@@ -13,9 +13,5 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
-**👀 I'm currently working on many open and closed-source repos, most of which are either open source or not available at all publicly**
-
-I'm also learning C/C++ and GAS Intel assembly. 💀
-
-I'm open to collabing on some projects, but I have a "full plate", and will commit very, very, *very* sparsely
+---
+Not much here, is there?
